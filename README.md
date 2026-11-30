@@ -1,0 +1,1 @@
+Terraform Practice -> Git -> AWS_EC2_Server -> Plan/Apply
