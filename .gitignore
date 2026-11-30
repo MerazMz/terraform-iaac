@@ -1,0 +1,12 @@
+*.terraform
+*.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.backup
+*.tfvars.backup.backup
+*.tfvars.backup.backup.backup
+*.tfvars.backup.backup.backup.backup
+*.tfvars.backup.backup.backup.backup.backup
+*.tfvars.backup.backup.backup.backup.backup.backup
+*.tfvars.backup.backup.backup.backup.backup.backup.backup
