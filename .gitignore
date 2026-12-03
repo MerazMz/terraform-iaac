@@ -1,3 +1,17 @@
+.env
+
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+.env.development
+.env.test
+.env.production
+
+*key-pair
+*key-pair.pub
+
 *.terraform
 *.terraform.lock.hcl
 *.tfstate
@@ -10,3 +24,4 @@
 *.tfvars.backup.backup.backup.backup.backup
 *.tfvars.backup.backup.backup.backup.backup.backup
 *.tfvars.backup.backup.backup.backup.backup.backup.backup
+
